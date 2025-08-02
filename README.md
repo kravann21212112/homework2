@@ -47,5 +47,65 @@ cd school -management
 ```
 ```python
 npm install
+```
+## Screenshot
 
+![alt text](https://lp-cms-production.imgix.net/2025-01/500pxRF93333033.jpg?auto=format,compress&q=72&fit=crop)
 
+## 🔧 Usage
+
+To run the server in development mode:
+```python
+npm run dev
+```
+To start the server normally:
+```python
+npm start
+```
+Access the API at
+```python 
+http://localhost:3000/api
+```
+
+## 📮 API Endpoints
+
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| POST   | /api/auth/login | Login to system |
+| GET | /api/students | Login to system |
+| POST | /api/students | Login to system |
+| PUT | /api/students/:id | Login to system |
+| DELETE | /api/students/:id | Login to system |
+
+## 🔑 Environment Variables
+
+Create a `.env` file in the root directory add:
+
+```python
+PORT = 3000
+DB_URT=your_database_connection_string
+JWT_SECRET=your_jwt_secret_key
+```
+## 🧪 Scripts
+```python
+npm start       # Start the server
+npm run dev     # Start with nodemon
+npm test        # Run test cases
+```
+## 👥 Contributors
+<a href="">
+    <img src="photo_2025-08-02_13-23-46.jpg" width="80" style="border-radius: 100%;" alt="User1"/>
+  </a>
+
+## 📄 License
+
+This project is licensed under the MIT License. See the LICENSE file for more details
+```python
+---
+
+Let me know:
+- if your project uses MongoDB or MySQL (so I can adjust that part),
+- if you want to include screenshots or setup diagrams,
+- or if you'd like this saved as a downloadable `.md` file.
+```
+##
